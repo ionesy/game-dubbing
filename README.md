@@ -1,4 +1,4 @@
-# Game dubbing — русский дубляж игр нейросетью
+﻿# Game dubbing — русский дубляж игр нейросетью
 
 Скилл для Claude Code и рабочие скрипты: русская озвучка игр клоном голоса по английскому оригиналу
 (F5-TTS Russian, RUAccent, Whisper), от разбора архивов игры до сборки мода и выкладки на Nexus.
@@ -19,7 +19,7 @@
 ## Другой компьютер
 1. Поставить Git и скачать репозиторий:
    ```powershell
-   git clone https://github.com/OWNER/game-dubbing "D:\Дубляж\GitHub\game-dubbing"
+   git clone https://github.com/ionesy/game-dubbing "D:\Дубляж\GitHub\game-dubbing"
    ```
 2. Скилл — в папку скиллов Claude (junction, чтобы `git pull` обновлял и скилл):
    ```powershell
