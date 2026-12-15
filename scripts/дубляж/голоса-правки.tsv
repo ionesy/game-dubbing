@@ -1,0 +1,28 @@
+# Образец-донор для голосов, которые звучат плохо при любом своём образце (решения Anatoly на слух).
+# [игра:|dlc:]голос[/ключ] — пакет и реплика необязательны<TAB>донор<TAB>пояснение
+# донор — голос:<голос> (его общий образец), реплика:<голос>/<ключ> (английский оригинал той реплики)
+# или низкая (свой голос, самая низкая спокойная фраза персонажа — мягче); «высокие:» перед донором — только для реплик,
+# где оригинал выше обычного голоса персонажа (в 1,8 раза и выше 250 Гц)
+unique_willian	реплика:nhw_child_citizen_2/aidialogstringinfo_affinity_low_52037	27.11.2026: детский — голос из 36
+unique_crimsonnightmare	голос:unique_bloodwalkercrussis	27.11.2026: голос из 43
+unique_ludvig_awakening	голос:unique_bloodwalkercrussis	27.11.2026: голос из 43
+unique_shop_shay_research	низкая	27.11.2026: синтетический → B
+unique_witch	низкая	27.11.2026: синтетический → B
+unique_bilwise	низкая	27.11.2026: синтетический → B
+nhm_child_citizen_1	низкая	27.11.2026: синтетический → B (проба на DLC)
+dlc:nhm_adult_citizen_4	высокие:реплика:nhw_child_citizen_2/aidialogstringinfo_affinity_low_52037	27.11.2026: в DLC под этим номером женщина/ребёнок (в игре — мужчина) — голос из 36 только на высокие реплики (женские), мужские — свой голос
+dlc:nhm_adult_citizen_6/damianstory_0000_dlc_npc_03_00473	реплика	27.11.2026: клич — только голос самой реплики (вариант B), хоть он и выше обычного
+unique_antumbraarchon	файл:antumbra_ru_4	Anatoly 02.12.2026: тембр («старческий») — из русской фразы 4 «Всё свершается по воле Умбры» (версия «было»), для всех остальных 20; потом эхо.py
+nhm_adult_soldier_2/aidialogstringinfo_criminal_03225	файл:ru_nhm_adult_soldier_2_aidialogstringinfo_affinity_max_50574	Anatoly 02.12.2026: английский в начале («This…») от образца-оригинала — образец своя русская реплика
+nhm_adult_soldier_4/aidialogstringinfo_criminal_03152	файл:ru_nhm_adult_soldier_4_questdialog_pywel_akapen_01658	Anatoly 02.12.2026: английский в начале («This…») от образца-оригинала — образец своя русская реплика
+unique_ancientpriscus/five_finger_mountain_9000_globalgametrack_00009	файл:ru_unique_ancientpriscus_five_finger_mountain_9000_boss_00_00001	Anatoly 02.12.2026: английский в начале («This…») от образца-оригинала — образец своя русская реплика
+unique_antumbrakharzek/desert_antumbraarchon_9000_dlc_boss_00_00036	файл:antumbra_ru_4	Anatoly 12.12.2026: весь Харзек голосом Атора; было — Anatoly 02.12.2026: английский в начале («This…») от образца-оригинала — образец своя русская реплика
+unique_shane/marnidragon_boss_4010_dlc_npc_00_00106	файл:ru_unique_shane_silverwolf_mountain_2900_npc_00_00038	Anatoly 02.12.2026: английский в начале («This…») от образца-оригинала — образец своя русская реплика
+nhw_child_beggar_2	реплика:nhw_child_citizen_2/aidialogstringinfo_affinity_low_52037	03.12.2026: синтовый голос — детский из 36 (Anatoly, короткие высокие 14)
+nhm_child_citizen_2/cd_minigame_rockpapersci_base_npc_00016	низкая	Anatoly 10.12.2026: синтовый голос в этой фразе (видео, «Камень, ножницы, бумага») — свой мягче, C
+unique_bloodwalkercrussis/blood_golem_9000_new_boss_00_00008	файл:antumbra_ru_4	Anatoly 12.12.2026: своя реплика не зловещая — голос Атора (фраза «Всё свершается…»), потом эхо; Anatoly 12.12.2026 (большая проверка, обрезка 38): «должен быть зловещим мужским с эхом» — вышло 150 Гц при обычных 110; образец — своя реплика 00017
+unique_antumbrastaff	файл:antumbra_ru_4	Anatoly 12.12.2026 (5 фраз Антумбры, №5 — плохо): по образу Атора, потом эхо
+unique_antumbrakharzek	файл:antumbra_ru_4	Anatoly 12.12.2026 (5 фраз Антумбры, №3 — плохо): по образу Атора, потом эхо
+unique_titan/titan_9999_new_boss_01_00082	файл:titan_ru_00063	зловещий тембр как в русском «Теперь мне всё ясно»; образец из английского 00063 дал шипящие (Anatoly 14.12.2026)
+unique_whitecrow/meetalustain_0110_npc_00_00010	файл:whitecrow_ru_00014	женская версия «Ты уверена?»: образец по звуку «Y-Y-Y…» даёт кашу; донор — наш русский дубль той же сцены (15.12.2026)
+unique_hernand_soldier_1/questdialog_main_00879	файл:hernand_soldier_ru_00878	«Удачи в пути!» со своим образцом всегда выходит «Yes»; донор — наш русский дубль предыдущей реплики сцены (Anatoly 15.12.2026)

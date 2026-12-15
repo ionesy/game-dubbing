@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.status.json
+*.log
+*.log.err
+.venv*/
+# тексты и звук игр сюда не кладём
+реплики*.tsv
+текст-правки.tsv
+ручные-замены.tsv
+*.wav
+*.ogg
+*.mp3
+*.wem
+*.paz

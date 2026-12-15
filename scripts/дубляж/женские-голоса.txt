@@ -1,0 +1,18 @@
+# Женские персонажи без пометки пола в репликах — их текст переводится в женский род (род.py).
+# По одному голосу на строку. Пол «ж» в реплики.tsv учитывается и без списка.
+# Дамиан — Anatoly 27.11.2026; остальные — по именам (ведьмы, женские имена), проверить на слух.
+unique_damian
+unique_nairah
+unique_witch
+unique_witch_bari
+unique_witch_elowen
+unique_witch_lyseleah
+unique_witch_areciel
+unique_hexe_marie
+unique_matilda
+unique_marina
+unique_joan
+unique_lauren
+unique_evelyn
+unique_marcella
+unique_shop_nhw
