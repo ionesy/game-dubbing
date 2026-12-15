@@ -17,7 +17,9 @@
 файлы и тексты игр, готовый звук.
 
 ## Другой компьютер
-1. Поставить Git и скачать репозиторий:
+1. Скачать. Проще всего — архивом, без Git: https://github.com/ionesy/game-dubbing/archive/refs/heads/main.zip
+   (или кнопка **Code → Download ZIP**), распаковать в `D:\Дубляж\GitHub\game-dubbing`. Минус: обновления —
+   заново качать архив. С Git обновление одной командой `git pull`:
    ```powershell
    git clone https://github.com/ionesy/game-dubbing "D:\Дубляж\GitHub\game-dubbing"
    ```
